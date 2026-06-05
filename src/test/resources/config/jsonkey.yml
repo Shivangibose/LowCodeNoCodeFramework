@@ -1,0 +1,5 @@
+"$postId": "id"
+"$postUserId": "userId"
+"$reqresUserId": "data.id"
+"$reqresFirstUserId": "data[0].id"
+"$id": "may[0].id"

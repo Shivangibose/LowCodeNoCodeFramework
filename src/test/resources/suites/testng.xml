@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API BDD Suite" verbose="1">
+    <test name="Cucumber API Tests">
+        <classes>
+            <class name="com.lowcodenowcode.api.runner.TestRunner"/>
+            <class name="com.lowcodenowcode.api.config.ApiConfigLoaderTest"/>
+            <class name="com.lowcodenowcode.api.context.ScenarioContextTest"/>
+            <class name="com.lowcodenowcode.api.execution.RequestMutatorTest"/>
+            <class name="com.lowcodenowcode.api.validation.ResponseValidatorTest"/>
+        </classes>
+    </test>
+</suite>

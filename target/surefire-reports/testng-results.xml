@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="26" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-06T05:14:23 IST" name="API BDD Suite" finished-at="2026-06-06T05:14:24 IST" duration-ms="1338">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.lowcodenowcode.api.runner.TestRunner@13e39c73]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-06T05:14:23 IST" name="Cucumber API Tests" finished-at="2026-06-06T05:14:24 IST" duration-ms="1338">
+      <class name="com.lowcodenowcode.api.validation.ResponseValidatorTest">
+        <test-method signature="failsWhenFieldValueDoesNotMatch()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="failsWhenFieldValueDoesNotMatch" finished-at="2026-06-06T05:14:24 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failsWhenFieldValueDoesNotMatch -->
+        <test-method signature="failsWhenJsonPathAliasIsMissing()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="failsWhenJsonPathAliasIsMissing" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failsWhenJsonPathAliasIsMissing -->
+        <test-method signature="validatesArraySizeNotEmptyAndEachItemField()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesArraySizeNotEmptyAndEachItemField" finished-at="2026-06-06T05:14:24 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesArraySizeNotEmptyAndEachItemField -->
+        <test-method signature="validatesConfiguredExpectations()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesConfiguredExpectations" finished-at="2026-06-06T05:14:24 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesConfiguredExpectations -->
+        <test-method signature="validatesErrorMessageAndCode()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesErrorMessageAndCode" finished-at="2026-06-06T05:14:24 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesErrorMessageAndCode -->
+        <test-method signature="validatesFieldIsNotNullContainsAndType()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesFieldIsNotNullContainsAndType" finished-at="2026-06-06T05:14:24 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesFieldIsNotNullContainsAndType -->
+        <test-method signature="validatesFieldValueAsStringForCucumberStepArguments()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesFieldValueAsStringForCucumberStepArguments" finished-at="2026-06-06T05:14:24 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesFieldValueAsStringForCucumberStepArguments -->
+        <test-method signature="validatesFieldValueUsingJsonPathAlias()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesFieldValueUsingJsonPathAlias" finished-at="2026-06-06T05:14:24 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesFieldValueUsingJsonPathAlias -->
+        <test-method signature="validatesJsonSchemaFromClasspath()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesJsonSchemaFromClasspath" finished-at="2026-06-06T05:14:24 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesJsonSchemaFromClasspath -->
+        <test-method signature="validatesMultipleFieldValues()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesMultipleFieldValues" finished-at="2026-06-06T05:14:24 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesMultipleFieldValues -->
+        <test-method signature="validatesMultipleFieldValuesUsingJsonPathAliases()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesMultipleFieldValuesUsingJsonPathAliases" finished-at="2026-06-06T05:14:24 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesMultipleFieldValuesUsingJsonPathAliases -->
+        <test-method signature="validatesMultipleHeaderValues()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesMultipleHeaderValues" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesMultipleHeaderValues -->
+        <test-method signature="validatesResponseTimeLimit()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesResponseTimeLimit" finished-at="2026-06-06T05:14:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesResponseTimeLimit -->
+        <test-method signature="validatesSingleHeaderValue()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesSingleHeaderValue" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesSingleHeaderValue -->
+        <test-method signature="validatesStatusCode()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesStatusCode" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesStatusCode -->
+        <test-method signature="validatesStatusCodeIsOneOfAllowedValues()[pri:0, instance:com.lowcodenowcode.api.validation.ResponseValidatorTest@4b520ea8]" started-at="2026-06-06T05:14:24 IST" name="validatesStatusCodeIsOneOfAllowedValues" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatesStatusCodeIsOneOfAllowedValues -->
+      </class> <!-- com.lowcodenowcode.api.validation.ResponseValidatorTest -->
+      <class name="com.lowcodenowcode.api.context.ScenarioContextTest">
+        <test-method signature="clearsVariablesOnReset()[pri:0, instance:com.lowcodenowcode.api.context.ScenarioContextTest@30ee2816]" started-at="2026-06-06T05:14:24 IST" name="clearsVariablesOnReset" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearsVariablesOnReset -->
+        <test-method signature="failsWhenScenarioVariableIsMissing()[pri:0, instance:com.lowcodenowcode.api.context.ScenarioContextTest@30ee2816]" started-at="2026-06-06T05:14:24 IST" name="failsWhenScenarioVariableIsMissing" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failsWhenScenarioVariableIsMissing -->
+        <test-method signature="storesAndReadsScenarioVariables()[pri:0, instance:com.lowcodenowcode.api.context.ScenarioContextTest@30ee2816]" started-at="2026-06-06T05:14:24 IST" name="storesAndReadsScenarioVariables" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- storesAndReadsScenarioVariables -->
+      </class> <!-- com.lowcodenowcode.api.context.ScenarioContextTest -->
+      <class name="com.lowcodenowcode.api.config.ApiConfigLoaderTest">
+        <test-method signature="loadsRequestByKeyFromJsonConfigFile()[pri:0, instance:com.lowcodenowcode.api.config.ApiConfigLoaderTest@c267ef4]" started-at="2026-06-06T05:14:24 IST" name="loadsRequestByKeyFromJsonConfigFile" finished-at="2026-06-06T05:14:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadsRequestByKeyFromJsonConfigFile -->
+        <test-method signature="throwsWhenJsonConfigIsMalformed()[pri:0, instance:com.lowcodenowcode.api.config.ApiConfigLoaderTest@c267ef4]" started-at="2026-06-06T05:14:24 IST" name="throwsWhenJsonConfigIsMalformed" finished-at="2026-06-06T05:14:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- throwsWhenJsonConfigIsMalformed -->
+        <test-method signature="throwsWhenRequestKeyIsMissing()[pri:0, instance:com.lowcodenowcode.api.config.ApiConfigLoaderTest@c267ef4]" started-at="2026-06-06T05:14:24 IST" name="throwsWhenRequestKeyIsMissing" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- throwsWhenRequestKeyIsMissing -->
+      </class> <!-- com.lowcodenowcode.api.config.ApiConfigLoaderTest -->
+      <class name="com.lowcodenowcode.api.runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.lowcodenowcode.api.runner.TestRunner@13e39c73]" started-at="2026-06-06T05:14:23 IST" name="setUpClass" finished-at="2026-06-06T05:14:23 IST" duration-ms="146" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6c1e40d9]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.lowcodenowcode.api.runner.TestRunner@13e39c73]" started-at="2026-06-06T05:14:23 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-06T05:14:24 IST" duration-ms="1058" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Execute an API request by key"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JSON configured API requests"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.lowcodenowcode.api.runner.TestRunner@13e39c73]" started-at="2026-06-06T05:14:24 IST" name="tearDownClass" finished-at="2026-06-06T05:14:24 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.lowcodenowcode.api.runner.TestRunner -->
+      <class name="com.lowcodenowcode.api.execution.RequestMutatorTest">
+        <test-method signature="appliesBearerTokenFromProvidedValue()[pri:0, instance:com.lowcodenowcode.api.execution.RequestMutatorTest@2805d709]" started-at="2026-06-06T05:14:24 IST" name="appliesBearerTokenFromProvidedValue" finished-at="2026-06-06T05:14:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appliesBearerTokenFromProvidedValue -->
+        <test-method signature="overridesRequestParts()[pri:0, instance:com.lowcodenowcode.api.execution.RequestMutatorTest@2805d709]" started-at="2026-06-06T05:14:24 IST" name="overridesRequestParts" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overridesRequestParts -->
+        <test-method signature="setsBodyFieldUsingDotPathAndJsonScalarCoercion()[pri:0, instance:com.lowcodenowcode.api.execution.RequestMutatorTest@2805d709]" started-at="2026-06-06T05:14:24 IST" name="setsBodyFieldUsingDotPathAndJsonScalarCoercion" finished-at="2026-06-06T05:14:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setsBodyFieldUsingDotPathAndJsonScalarCoercion -->
+      </class> <!-- com.lowcodenowcode.api.execution.RequestMutatorTest -->
+    </test> <!-- Cucumber API Tests -->
+  </suite> <!-- API BDD Suite -->
+</testng-results>

@@ -1,0 +1,42 @@
+{
+  "getPost": {
+    "baseUrl": "https://jsonplaceholder.typicode.com",
+    "endpoint": "/posts/{postId}",
+    "method": "GET",
+    "headers": {},
+    "pathParams": {
+      "postId": 1
+    },
+    "queryParams": {},
+    "body": null,
+    "expected": {
+      "statusCode": 200,
+      "fields": {
+        "id": 1,
+        "userId": 1
+      }
+    }
+  },
+  "createPost": {
+    "baseUrl": "https://jsonplaceholder.typicode.com",
+    "endpoint": "/posts",
+    "method": "POST",
+    "headers": {
+      "Accept": "application/json"
+    },
+    "queryParams": {},
+    "pathParams": {},
+    "body": {
+      "title": "framework sample",
+      "body": "request payload comes from JSON config",
+      "userId": 1
+    },
+    "expected": {
+      "statusCode": 201,
+      "fields": {
+        "title": "framework sample",
+        "userId": 1
+      }
+    }
+  }
+}
